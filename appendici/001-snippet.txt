@@ -1,0 +1,12 @@
+workspace/
+  IDENTITY.md        # Nome, ruolo, bio dell'agente
+  SOUL.md            # Tono, valori, regole operative
+  USER.md            # Chi è l'utente, contesto, preferenze
+  AGENTS.md          # Routing canali e multi-agente
+  TOOLS.md           # Tool abilitati e policy d'uso
+  HEARTBEAT.md       # Automazioni programmate
+  MEMORY.md          # Strategia di memorizzazione (config)
+  memory/            # Dati persistenti (generati)
+    daily/           #   Log giornalieri
+    entities/        #   Schede entità (clienti, progetti)
+    reflections/     #   Sintesi periodiche

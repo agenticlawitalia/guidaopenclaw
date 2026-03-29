@@ -1,0 +1,19 @@
+# config/mcp-servers.yaml
+servers:
+  todoist:
+    command: "npx"
+    args: ["-y", "@anthropic/mcp-server-todoist"]
+    env:
+      TODOIST_API_KEY: "${TODOIST_API_KEY}"
+    
+  google-calendar:
+    command: "npx"
+    args: ["-y", "@anthropic/mcp-server-google-calendar"]
+    env:
+      GOOGLE_CREDENTIALS_PATH: "./credentials/google.json"
+    
+  filesystem:
+    command: "npx"
+    args: ["-y", "@anthropic/mcp-server-filesystem"]
+    env:
+      ALLOWED_PATHS: "/home/user/documents,/home/user/reports"

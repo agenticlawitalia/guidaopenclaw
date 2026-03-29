@@ -1,0 +1,9 @@
+// Risposta dal server
+{
+  "result": {
+    "content": [{
+      "type": "text",
+      "text": "Record trovato:\nNome: Mario Rossi\nEmail: m.rossi@example.com\nPiano: Professional (rinnovo: 2026-09)\nUltimo contatto: 2026-02-28\nNote: Interessato a upgrade Enterprise"
+    }]
+  }
+}

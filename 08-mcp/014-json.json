@@ -1,0 +1,25 @@
+// Response: tool disponibili
+{
+  "result": {
+    "tools": [
+      {
+        "name": "todoist_create_task",
+        "description": "Crea un nuovo task in Todoist",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "content": { "type": "string" },
+            "due_string": { "type": "string" },
+            "priority": { "type": "integer", "min": 1, "max": 4 }
+          },
+          "required": ["content"]
+        }
+      },
+      {
+        "name": "todoist_list_tasks",
+        "description": "Elenca i task con filtro opzionale",
+        "inputSchema": { "..." : "..." }
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Richiesta (dall'agente al MCP server)
+{
+  "jsonrpc": "2.0",
+  "method": "tools/call",
+  "params": {
+    "name": "airtable_search",
+    "arguments": {
+      "table": "Leads",
+      "filter": "created_date >= '2026-03-24'"
+    }
+  },
+  "id": 1
+}
+
+# Risposta (dal MCP server all'agente)
+{
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [{"type": "text", "text": "Found 12 records..."}]
+  },
+  "id": 1
+}

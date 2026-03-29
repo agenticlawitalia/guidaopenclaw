@@ -1,0 +1,7 @@
+# Formato interno OpenClaw
+channel: telegram
+user_id: "987654321"
+user_name: "Marco"
+content: "Quanti lead abbiamo acquisito questa settimana?"
+timestamp: "2026-03-28T08:00:00Z"
+media: null

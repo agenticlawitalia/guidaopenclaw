@@ -1,0 +1,11 @@
+# Firewall: lista utenti/IP
+firewall:
+  whitelist:
+    telegram_users: [12345678, 87654321]  # Solo questi user ID
+    discord_roles: ["team", "admin"]      # Solo questi ruoli
+    
+  blacklist:
+    telegram_users: []  # Utenti bannati
+    ip_addresses: []    # IP bloccati
+    
+  default_action: "deny"  # Nega se non in whitelist

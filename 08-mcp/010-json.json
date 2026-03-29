@@ -1,0 +1,12 @@
+{
+  "method": "tools/call",
+  "params": {
+    "name": "email_send",
+    "arguments": {
+      "to": "m.rossi@example.com",
+      "subject": "Riepilogo riunione del 14 luglio",
+      "body": "Gentile Mario,\n\ncome discusso oggi:\n1. Migrazione al piano Enterprise entro Q4\n2. POC con 3 agenti specializzati\n3. Training team il 25 luglio\n\nAllego la proposta dettagliata.\n\nCordiali saluti",
+      "attachments": ["proposta-enterprise-rossi.pdf"]
+    }
+  }
+}

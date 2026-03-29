@@ -1,0 +1,25 @@
+schedule:
+  - trigger: "ogni giorno alle 8:30"
+    action: |
+      Morning pipeline review:
+      - Deal in scadenza questa settimana
+      - Follow-up programmati per oggi
+      - Lead non contattati da > 7 giorni
+      Invia riepilogo su Telegram.
+
+  - trigger: "ogni venerdi alle 17:00"
+    action: |
+      Report settimanale vendite:
+      - Nuovi lead qualificati
+      - Deal avanzati di stage
+      - Revenue previsto vs target
+      - Conversion rate per stage
+      Invia su Telegram e email al sales manager.
+
+  - trigger: "ogni primo del mese alle 9:00"
+    action: |
+      Report mensile:
+      - Pipeline totale (valore EUR)
+      - Win rate del mese
+      - Deal persi e motivi
+      - Previsione per il mese prossimo

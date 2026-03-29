@@ -1,0 +1,9 @@
+my-custom-skill/
+├── skill.yaml          # Metadata (nome, versione, dipendenze)
+├── README.md           # Documentazione e esempi d'uso
+├── prompts/
+│   ├── main.md         # Prompt principale
+│   └── templates/
+│       └── output-format.md  # Template per output strutturati
+└── config/
+    └── defaults.yaml   # Parametri di default

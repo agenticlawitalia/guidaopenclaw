@@ -1,0 +1,24 @@
+# config/mcp-servers.yaml
+servers:
+  todoist:
+    command: "npx"
+    args: ["-y", "@mcp/todoist-server"]
+    env:
+      TODOIST_API_KEY: "${TODOIST_API_KEY}"
+    enabled: true
+    timeout: 30000   # ms, opzionale (default: 30000)
+
+  google-calendar:
+    command: "npx"
+    args: ["-y", "@mcp/google-calendar-server"]
+    env:
+      GOOGLE_CREDENTIALS: "${GOOGLE_CREDENTIALS_PATH}"
+    enabled: true
+
+  airtable:
+    command: "npx"
+    args: ["-y", "@mcp/airtable-server"]
+    env:
+      AIRTABLE_API_KEY: "${AIRTABLE_API_KEY}"
+      AIRTABLE_BASE_ID: "${AIRTABLE_BASE_ID}"
+    enabled: true

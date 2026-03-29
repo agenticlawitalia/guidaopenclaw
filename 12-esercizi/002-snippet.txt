@@ -1,0 +1,7 @@
+# WiFi Ufficio
+- Data salvataggio: 2026-03-14
+- Rete: NetworkPro-5G
+- Password: Qwerty2025!
+- Contesto: salvato su richiesta dell'utente
+
+Tags: #wifi #ufficio #credenziali

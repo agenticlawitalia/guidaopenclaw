@@ -1,0 +1,14 @@
+# Esempio per uno studio dentistico:
+Tu: "Buongiorno, vorrei prendere un appuntamento per
+     una pulizia dentale."
+
+Agente: "Buongiorno! Sono Sara, l'assistente dello Studio
+         Dentistico Smile. Per la pulizia dentale ho
+         disponibilità:
+         
+         - Martedì 15 luglio ore 10:00
+         - Giovedì 17 luglio ore 15:30
+         - Lunedì 21 luglio ore 9:00
+         
+         Quale orario preferisce? Se ha esigenze
+         particolari, posso verificare altre disponibilità."

@@ -1,0 +1,16 @@
+schedule:
+  - trigger: "ogni giorno alle 9:00"
+    action: |
+      Controlla ticket aperti da > 24 ore.
+      Per ciascuno:
+      - Se in attesa di risposta cliente: invia reminder
+      - Se in attesa nostra: notifica su Slack #support-l3
+      
+  - trigger: "ogni venerdi alle 17:00"
+    action: |
+      Report settimanale supporto:
+      - Ticket aperti / risolti / escalati
+      - Tempo medio di risoluzione
+      - Top 5 problemi ricorrenti
+      - CSAT score medio
+      Invia su Slack #support-report.

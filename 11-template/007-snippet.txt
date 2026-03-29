@@ -1,0 +1,15 @@
+# TOOLS.md - Sales Agent
+
+## Skills
+- sales-outreach: messaggi personalizzati e cadence
+  - Cadence standard: giorno 0 (intro), giorno 3 (valore),
+    giorno 7 (case study), giorno 14 (ultima call)
+- proposal-generator: proposte commerciali PDF
+  - Template: standard, enterprise, custom
+- lead-qualifier: scoring automatico BANT
+
+## Server MCP
+- airtable: CRM (base "Vendite", tabelle Clienti/Pipeline/Deal)
+- todoist: task di follow-up e promemoria
+- google-calendar: appuntamenti demo e call
+- email: invio proposte e follow-up

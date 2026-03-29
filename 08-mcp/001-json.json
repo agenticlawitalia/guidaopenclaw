@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": "req-001",
+  "method": "tools/call",
+  "params": {
+    "name": "todoist_create_task",
+    "arguments": {
+      "content": "Inviare proposta al cliente Rossi",
+      "due_string": "domani alle 10",
+      "priority": 3,
+      "project_id": "inbox"
+    }
+  }
+}

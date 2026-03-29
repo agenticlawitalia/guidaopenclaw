@@ -1,0 +1,19 @@
+# Acme Corp
+
+## Info base
+- Settore: E-commerce
+- Contatto: Laura Bianchi (CEO), laura@acme.it
+- Dimensione: 15 dipendenti
+- Primo contatto: 2026-02-15
+
+## Storia interazioni
+- 2026-02-15: Discovery call (30 min). Problema: gestione ordini manuale
+- 2026-02-22: Inviata proposta v1 (EUR 3.500 setup + EUR 800/mese)
+- 2026-03-01: Feedback: budget OK, vogliono demo prima di firmare
+- 2026-03-10: Demo live (45 min). Impressionati da automazione email
+- 2026-03-15: FIRMATO. Inizio progetto: 2026-03-20
+
+## Note
+- Laura preferisce comunicazione via email, non Telegram
+- Budget sensibile: non proporre upsell prima del mese 3
+- Competitor: usano Zapier, insoddisfatti della rigidità

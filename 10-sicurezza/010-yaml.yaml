@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-03-14T10:30:15Z",
+  "level": "info",
+  "event": "mcp_call",
+  "user_id": "tg:12345678",
+  "channel": "telegram",
+  "tool": "todoist_create_task",
+  "params": {
+    "content": "Chiamare fornitore",
+    "due_string": "domani alle 15"
+  },
+  "result": "success",
+  "latency_ms": 450,
+  "tokens_used": 1200,
+  "cost_eur": 0.004
+}

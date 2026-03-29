@@ -1,0 +1,15 @@
+Discord Server
+  |
+  +-- #generale (Coord ascolta)
+  |     |
+  |     +-- Domanda tecnica? -> inoltra a #tech-support
+  |     +-- Domanda organizzativa? -> risponde direttamente
+  |
+  +-- #tech-support (Tech ascolta)
+  |     |
+  |     +-- Risolvibile? -> risponde
+  |     +-- Non risolvibile in 3 msg? -> crea ticket Todoist
+  |
+  +-- #daily (Coord scrive alle 9:00)
+  |
+  +-- #report (Coord scrive il venerdi')

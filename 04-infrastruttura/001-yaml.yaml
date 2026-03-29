@@ -1,0 +1,13 @@
+# docker-compose.yml
+version: "3.9"
+services:
+  openclaw:
+    image: openclaw/openclaw:latest
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./workspace:/app/workspace
+      - ./logs:/app/logs
+    env_file:
+      - .env

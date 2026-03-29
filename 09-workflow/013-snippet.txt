@@ -1,0 +1,11 @@
+Telegram (cliente)
+    |
+    v
+OpenClaw Gateway
+    |
+    +-> Airtable (CRM: dati cliente, pipeline)
+    +-> Todoist (task: follow-up, promemoria)
+    +-> Google Calendar (appuntamenti)
+    |
+    v
+Memoria (storico interazioni per cliente)

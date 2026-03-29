@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "id": "req-001",
+  "error": {
+    "code": -32602,
+    "message": "Parametro 'content' obbligatorio mancante"
+  }
+}

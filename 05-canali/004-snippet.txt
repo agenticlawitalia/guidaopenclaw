@@ -1,0 +1,9 @@
+Server "La Mia Azienda"
+├── CATEGORIA: Agenti AI
+│   ├── #morning-briefing  -> Agente "Briefer"
+│   ├── #task-manager      -> Agente "TaskBot"
+│   ├── #sales-pipeline    -> Agente "SalesBot"
+│   └── #support           -> Agente "SupportBot"
+└── CATEGORIA: Team
+    ├── #generale
+    └── #sviluppo

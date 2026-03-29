@@ -1,0 +1,20 @@
+# config/gdpr.yaml
+gdpr:
+  enabled: true
+  
+  welcome_message: |
+    Ciao! Sono {agent_name}, un assistente AI di {company}.
+    Tratto i tuoi dati secondo la nostra privacy policy:
+    {privacy_policy_url}
+    Scrivendo qui acconsenti al trattamento.
+    Puoi richiedere /delete_my_data in qualsiasi momento.
+    
+  data_retention:
+    conversations: 365  # giorni
+    memory: 730          # giorni
+    logs: 90             # giorni
+    
+  commands:
+    delete_data: "/delete_my_data"
+    export_data: "/export_my_data"
+    privacy_info: "/privacy"

@@ -1,0 +1,8 @@
+# config/mcp-servers.yaml
+servers:
+  gestionale:
+    command: "npx"
+    args: ["tsx", "./mcp-servers/gestionale/server.ts"]
+    env:
+      GESTIONALE_DB_URL: "${GESTIONALE_DB_URL}"
+      GESTIONALE_API_KEY: "${GESTIONALE_API_KEY}"

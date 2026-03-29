@@ -1,0 +1,11 @@
+# TOOLS.md
+
+## Skills abilitate
+- sales-outreach: messaggi personalizzati e follow-up
+- proposal-generator: proposte commerciali
+- meeting-summarizer: riassunti riunioni
+
+## Server MCP
+- todoist: gestione task e promemoria
+- google-calendar: appuntamenti e disponibilita'
+- airtable: CRM (database clienti e pipeline)

@@ -1,0 +1,24 @@
+schedule:
+  - trigger: "ogni 5 minuti"
+    action: |
+      Health check silenzioso:
+      - Controlla endpoint /health di tutti i servizi
+      - Controlla CPU/RAM/Disco
+      - Se anomalia: notifica su Slack #ops-alerts
+
+  - trigger: "ogni giorno alle 8:00"
+    action: |
+      Morning ops report:
+      - Uptime ultime 24h per servizio
+      - Errori 5xx (trend vs ieri)
+      - Deploy effettuati
+      - Alert triggerati e risolti
+      Invia su Slack #ops-daily.
+
+  - trigger: "ogni lunedi alle 9:00"
+    action: |
+      Weekly reliability report:
+      - SLA compliance (target 99.9%)
+      - Incidenti della settimana con RCA
+      - Top 5 errori per frequenza
+      - Raccomandazioni per la settimana

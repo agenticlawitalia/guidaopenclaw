@@ -1,0 +1,21 @@
+# Weekly Report Generator
+
+Quando ti viene chiesto un report settimanale, segui questa struttura:
+
+## 1. Metriche chiave
+- Task completati vs pianificati (percentuale)
+- Ore risparmiate stimate
+- Messaggi processati
+
+## 2. Highlight della settimana
+- Top 3 risultati positivi
+- Top 2 problemi riscontrati
+
+## 3. Azioni per la prossima settimana
+- Priorità ordinate per impatto
+
+## Regole
+- Usa SEMPRE numeri concreti, mai "molti" o "alcuni"
+- Confronta con la settimana precedente quando possibile
+- Massimo 1 pagina
+- Formato: tabella per metriche, bullet per il resto

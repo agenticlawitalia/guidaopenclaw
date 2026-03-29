@@ -1,0 +1,14 @@
+// L'agente chiama il tool search_records
+{
+  "method": "tools/call",
+  "params": {
+    "name": "airtable_search_records",
+    "arguments": {
+      "base_id": "appXXXXXXXXXXXXXX",
+      "table": "Clienti",
+      "filter": "{Nome} = 'Mario Rossi'",
+      "fields": ["Nome", "Email", "Piano", "Ultimo contatto",
+                  "Note"]
+    }
+  }
+}

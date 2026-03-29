@@ -1,0 +1,2 @@
+// Request: elenco tool
+{ "method": "tools/list" }

@@ -1,0 +1,16 @@
+# HEARTBEAT.md
+
+schedule:
+  - trigger: "ogni lunedi alle 9:00"
+    action: |
+      Prepara il riepilogo settimanale:
+      - Pipeline: deal aperti, valore totale, deal in scadenza
+      - Task: completati vs pianificati
+      - Follow-up: clienti da ricontattare questa settimana
+      Invia su Telegram.
+
+  - trigger: "ogni giorno alle 18:00"
+    action: |
+      Controlla i task Todoist in scadenza oggi.
+      Se ce ne sono di incompleti, invia un promemoria
+      su Telegram con la lista.

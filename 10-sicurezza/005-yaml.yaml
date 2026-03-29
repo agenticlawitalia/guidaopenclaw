@@ -1,0 +1,13 @@
+output_filters:
+  - name: "credential_leak_detector"
+    patterns:
+      - "[A-Za-z0-9]{32,}"  # Potenziale API key
+      - "sk-[a-zA-Z0-9]+"   # OpenAI key pattern
+      - "pat_[a-zA-Z0-9]+"  # Todoist key pattern
+    action: "redact_and_alert"
+    
+  - name: "pii_detector"
+    patterns:
+      - "[A-Z]{6}[0-9]{2}[A-Z][0-9]{2}[A-Z][0-9]{3}[A-Z]"
+      - "[0-9]{16}"  # Numero carta di credito
+    action: "redact"

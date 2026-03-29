@@ -1,0 +1,19 @@
+Settimana 1-2: Setup (Fase S + W + I del metodo SWIFT)
+  - Installazione infrastruttura
+  - Configurazione identità e integrazioni
+  - Consegna v1.0 dell'agente
+
+Settimana 3-6: Fine-tuning (Fase F)
+  - Uso reale con feedback settimanale
+  - 2-3 iterazioni su SOUL.md e MEMORY.md
+  - Aggiunta/rimozione Skills e MCP
+
+Settimana 7-8: Test e go-live (Fase T)
+  - Stress test
+  - Training del team del cliente (1 ora)
+  - Go-live con monitoring attivo
+
+Dal mese 3: Manutenzione ordinaria
+  - Check settimanale performance
+  - Aggiornamenti OpenClaw
+  - Supporto via email/Telegram

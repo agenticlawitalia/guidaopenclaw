@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": "req-001",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Task creato: 'Inviare proposta al cliente Rossi'\n                Due: 2026-03-15T10:00:00Z | Priorità: alta\n                ID: 8234567890"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+schedule:
+  - trigger: "ogni giorno alle 9:00 (lun-ven)"
+    action: |
+      Daily standup automatico:
+      - Controlla task in scadenza oggi
+      - Identifica task bloccati (nessun aggiornamento da 48h)
+      - Invia riepilogo su Discord #daily
+
+  - trigger: "ogni venerdi alle 16:00"
+    action: |
+      Report settimanale:
+      - Task completati vs pianificati
+      - Velocity dello sprint
+      - Top 3 rischi per la prossima settimana
+      - Invia su Discord #report e via email allo sponsor
+
+  - trigger: "ogni lunedi alle 8:30"
+    action: |
+      Pianificazione settimana:
+      - Controlla backlog e sprint corrente
+      - Identifica dipendenze tra task
+      - Suggerisci priorita' per la settimana

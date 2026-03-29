@@ -1,0 +1,8 @@
+# Telegram webhook payload (semplificato)
+update_id: 123456789
+message:
+  from:
+    id: 987654321
+    first_name: "Marco"
+  text: "Quanti lead abbiamo acquisito questa settimana?"
+  date: 1711612800

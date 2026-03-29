@@ -1,0 +1,12 @@
+{
+  "method": "tools/call",
+  "params": {
+    "name": "todoist_create_task",
+    "arguments": {
+      "content": "Chiamare il fornitore",
+      "due_string": "venerdi alle 15",
+      "priority": 2,
+      "labels": ["telefonate"]
+    }
+  }
+}

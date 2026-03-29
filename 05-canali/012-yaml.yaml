@@ -1,0 +1,27 @@
+schedules:
+  morning_briefing:
+    trigger: "daily"
+    time: "08:00"
+    timezone: "Europe/Rome"
+    action: |
+      Prepara il briefing mattutino:
+      1. Controlla calendario (prossime 24h)
+      2. Verifica task urgenti in Todoist
+      3. Leggi ultime 3 notizie rilevanti
+      4. Invia riepilogo su Telegram
+
+  task_check:
+    trigger: "every_4_hours"
+    action: "Controlla task in scadenza nelle prossime 4 ore. Se ce ne sono, invia reminder."
+
+  weekly_report:
+    trigger: "weekly"
+    day: "Friday"
+    time: "17:00"
+    timezone: "Europe/Rome"
+    action: |
+      Genera report settimanale:
+      - Task completati vs pianificati
+      - Ore risparmiate stimate
+      - Problemi aperti
+      - Priorita' per la prossima settimana

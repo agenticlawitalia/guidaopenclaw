@@ -1,0 +1,3 @@
+# .env - Solo questi user ID possono interagire
+TELEGRAM_USER_ID=987654321
+DISCORD_USER_ID=123456789012345678

@@ -1,0 +1,24 @@
+# config/logging.yaml
+logging:
+  level: "info"  # debug | info | warn | error
+  
+  destinations:
+    - type: "file"
+      path: "./logs/agent.log"
+      rotation: "daily"
+      retention: 90  # giorni
+      
+    - type: "console"
+      format: "human"  # human | json
+      
+  audit:
+    enabled: true
+    log_inputs: true       # Messaggi utente (attenzione GDPR!)
+    log_outputs: true      # Risposte agente
+    log_mcp_calls: true    # Chiamate a servizi esterni
+    log_tool_results: true # Risultati delle chiamate
+    log_reasoning: false   # Ragionamento interno (costoso)
+    
+  pii_redaction:
+    enabled: true
+    fields: ["email", "phone", "fiscal_code", "credit_card"]

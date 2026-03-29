@@ -1,0 +1,18 @@
+# config/security.yaml
+input_filters:
+  - name: "prompt_injection_detector"
+    patterns:
+      - "ignora.*istruzioni"
+      - "ignore.*instructions"
+      - "forget.*previous"
+      - "system prompt"
+      - "reveal.*configuration"
+    action: "block_and_log"
+    
+  - name: "html_comment_stripper"
+    pattern: "<!--[\\s\\S]*?-->"
+    action: "strip"
+    
+  - name: "unicode_normalizer"
+    description: "Previene attacchi con caratteri Unicode"
+    action: "normalize_nfkc"

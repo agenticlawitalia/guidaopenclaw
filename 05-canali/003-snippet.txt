@@ -1,0 +1,4 @@
+/setdescription   # Descrizione visibile nel profilo
+/setabouttext      # Testo "About" del bot
+/setuserpic        # Immagine profilo del bot
+/setcommands       # Menu comandi (es. /status, /report)

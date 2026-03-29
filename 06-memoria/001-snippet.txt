@@ -1,0 +1,17 @@
+memory/
+├── daily/
+│   ├── 2026-03-28.md        # Log giornaliero conversazioni
+│   ├── 2026-03-27.md
+│   └── 2026-03-26.md
+├── clients/
+│   ├── acme-corp.md          # Profilo cliente: contatti, storia, note
+│   └── beta-llc.md
+├── projects/
+│   ├── website-redesign.md   # Stato progetto, decisioni, milestone
+│   └── app-mobile.md
+├── decisions/
+│   ├── 2026-03-pricing.md    # Decisioni importanti con contesto
+│   └── 2026-02-stack-tech.md
+└── templates/
+    ├── client-profile.md     # Template per nuovi clienti
+    └── project-brief.md      # Template per nuovi progetti

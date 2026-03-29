@@ -1,0 +1,19 @@
+# 2026-03-28 - Log conversazioni
+
+## 08:01 - Briefing mattutino
+- Preparato briefing: 12 nuovi lead, 3 task urgenti
+- Fonte dati: Airtable (leads), Todoist (task), Google News (notizie)
+- Azione: inviato su Telegram
+
+## 10:15 - Richiesta proposta Acme Corp
+- Marco ha chiesto di preparare proposta per Acme Corp
+- Recuperato profilo da [[clients/acme-corp]]
+- Generata proposta: 3 pagine, focus su automazione HR
+- Allegata su Telegram come PDF
+- Link: [[projects/acme-proposta-marzo]]
+
+## 14:30 - Follow-up lead LinkedIn
+- Processati 5 lead da LinkedIn
+- Inviati messaggi personalizzati (template sales-outreach)
+- Risultati: 2 risposte positive, 1 meeting fissato
+- Aggiornato [[clients/beta-llc]] con nuovo contatto

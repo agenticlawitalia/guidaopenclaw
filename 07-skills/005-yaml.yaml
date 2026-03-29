@@ -1,0 +1,9 @@
+name: weekly-report-generator
+version: 1.0.0
+author: "Il tuo nome"
+description: "Genera report settimanali strutturati dai log dell'agente"
+category: productivity
+dependencies:
+  mcp: []  # Nessuna dipendenza MCP
+  skills: []
+compatibility: ">=1.2.0"

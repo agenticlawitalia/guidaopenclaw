@@ -1,0 +1,10 @@
+# TOOLS.md
+
+## Skills abilitate
+- content-writer-pro: Generazione contenuti (blog, social, newsletter)
+  - Stile preferito: informale, concreto, con esempi
+  - Lunghezza default: 800-1200 parole per blog post
+  
+- sales-outreach: Messaggi personalizzati per prospect
+  - Tono: professionale ma non formale
+  - Lingua: italiano (con adattamento per clienti internazionali)

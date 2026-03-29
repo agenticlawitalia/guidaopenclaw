@@ -1,0 +1,22 @@
+# config/gateway.yaml
+rate_limiting:
+  global:
+    max_requests_per_minute: 60
+    max_tokens_per_hour: 500000
+    max_cost_per_day_eur: 10.00
+    
+  per_user:
+    max_requests_per_minute: 10
+    max_tokens_per_request: 4000
+    cooldown_after_limit: 60  # secondi
+    
+  per_channel:
+    telegram:
+      max_messages_per_minute: 20
+    discord:
+      max_messages_per_minute: 30
+      
+  actions:
+    on_limit_reached: "respond_politely"
+    on_abuse_detected: "block_and_notify_admin"
+    on_cost_exceeded: "pause_and_alert"

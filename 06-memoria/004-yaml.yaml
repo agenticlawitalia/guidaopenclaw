@@ -1,0 +1,5 @@
+# Configurazione memory flush in .env
+RESERVE_TOKENS_FLOOR=40000
+SOFT_THRESHOLD_TOKENS=4000
+MEMORY_FLUSH_FORMAT=structured
+OBSIDIAN_VAULT_PATH=/home/openclaw/memory

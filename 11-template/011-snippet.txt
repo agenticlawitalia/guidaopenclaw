@@ -1,0 +1,16 @@
+# TOOLS.md - Customer Support
+
+## Skills
+- meeting-summarizer: riassunti delle call di supporto
+
+## Server MCP
+- zendesk: gestione ticket (creare, aggiornare, chiudere)
+  - Accesso: solo ticket del canale assegnato
+- notion: knowledge base interna (read-only)
+- slack: notifica escalation su #support-l3
+  - Formato: ticket ID, cliente, problema, urgenza
+
+## Knowledge base
+L'agente consulta automaticamente la knowledge base Notion
+prima di ogni risposta. Se trova un articolo rilevante,
+lo linka nella risposta.
